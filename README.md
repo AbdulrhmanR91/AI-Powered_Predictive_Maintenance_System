@@ -1,5 +1,4 @@
-# Machine-predictive-maintenance
-
+AI-Powered Predictive Maintenance System
 
 ![Predictive Maintenance](https://img.shields.io/badge/Predictive%20Maintenance-Model-green)
 
